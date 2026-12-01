@@ -1,7 +1,7 @@
 {
   "source": "OpenAlex",
-  "checked_at": "2026-11-30T08:32:48Z",
-  "citations": 70,
+  "checked_at": "2026-12-01T16:11:19Z",
+  "citations": 71,
   "h_index": 4,
   "i10_index": 2,
   "papers": {
@@ -23,7 +23,7 @@
     "engiworld": {
       "doi": "10.48550/arxiv.2609.37686",
       "work": "https://openalex.org/W7214948206",
-      "count": 5
+      "count": 6
     },
     "spatialworld": {
       "doi": "10.48550/arxiv.2606.09669",
@@ -47,12 +47,12 @@
     }
   },
   "publication_scan": {
-    "checked_at": "2026-11-30T08:32:48Z",
+    "checked_at": "2026-12-01T16:11:19Z",
     "added": [],
     "updated": [],
     "unconfirmed": 0,
     "unavailable_sources": [],
     "status": "complete",
-    "last_complete": "2026-11-30T08:32:48Z"
+    "last_complete": "2026-12-01T16:11:19Z"
   }
 }
