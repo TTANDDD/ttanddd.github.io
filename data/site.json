@@ -35,9 +35,38 @@
         "en": "Built environment & air quality",
         "zh": "建筑环境与空气质量"
       }
+    },
+    {
+      "id": "ai-science",
+      "name": {
+        "en": "AI for Science",
+        "zh": "AI for Science"
+      }
     }
   ],
   "papers": [
+    {
+      "id": "pub-303e8f374872",
+      "field": "ai-science",
+      "status": "published",
+      "year": 2026,
+      "title": "Time-series Conditional Generative Adversarial Network for High-Resolution Meteorological Observation Data to Mitigate Data Storage and Enhance Forecasting Models",
+      "venue": "Neurocomputing",
+      "authors": "Zhongke Qu, Hailong Qu, Feng Wang, Yuan Zhai, Yang Zhang, Chengwei Li, Xianrong Zhao, Shihan Fei, Zhibin Zhao, Zhaolin Gu",
+      "citation": "135854",
+      "links": [
+        [
+          "DOI",
+          "https://doi.org/10.1016/j.neucom.2026.135854"
+        ]
+      ],
+      "figures": [],
+      "public_source": {
+        "registry": "Crossref",
+        "url": "https://doi.org/10.1016/j.neucom.2026.135854",
+        "verified_at": "2026-12-05T07:55:49Z"
+      }
+    },
     {
       "id": "pub-dede52f03599",
       "field": "agents",
