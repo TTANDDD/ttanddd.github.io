@@ -1,10 +1,15 @@
 {
   "source": "OpenAlex",
-  "checked_at": "2026-12-08T04:36:10Z",
+  "checked_at": "2026-12-08T10:58:48Z",
   "citations": 74,
   "h_index": 4,
   "i10_index": 2,
   "papers": {
+    "pub-3ec461c8d166": {
+      "doi": "10.1016/j.bspc.2026.112029",
+      "work": "https://openalex.org/W7243971864",
+      "count": 0
+    },
     "pub-303e8f374872": {
       "doi": "10.1016/j.neucom.2026.135854",
       "work": "https://openalex.org/W7242599141",
@@ -52,12 +57,12 @@
     }
   },
   "publication_scan": {
-    "checked_at": "2026-12-08T04:36:10Z",
+    "checked_at": "2026-12-08T10:58:48Z",
     "added": [],
     "updated": [],
-    "unconfirmed": 1,
+    "unconfirmed": 0,
     "unavailable_sources": [],
     "status": "complete",
-    "last_complete": "2026-12-08T04:36:10Z"
+    "last_complete": "2026-12-08T10:58:48Z"
   }
 }
