@@ -37,17 +37,67 @@
       }
     },
     {
-      "id": "ai-science",
+      "id": "weather",
       "name": {
-        "en": "AI for Science",
-        "zh": "AI for Science"
+        "en": "Meteorology",
+        "zh": "气象科学"
+      }
+    },
+    {
+      "id": "medical",
+      "name": {
+        "en": "Medical imaging & healthcare",
+        "zh": "医学影像与医疗健康"
       }
     }
   ],
   "papers": [
     {
+      "id": "pub-3ec461c8d166",
+      "field": "medical",
+      "status": "published",
+      "year": 2027,
+      "title": "Regional constraints using an outside-box high-response reference and peak-localization evaluation in fracture radiograph classification",
+      "venue": "Biomedical Signal Processing and Control",
+      "authors": "Fake Meng, Xiaopeng Qin, Hongchang Zhang, Junliang Lin, Jianhua Zhao, Chaoliang Liang, Jingxiao Lu, Wu Gao, Zhangshun Nong, Qinghong Lu, Hailong Qu, Rongqing He",
+      "citation": "132, 112029",
+      "links": [
+        [
+          "DOI",
+          "https://doi.org/10.1016/j.bspc.2026.112029"
+        ]
+      ],
+      "figures": [
+        {
+          "file": "fracture-graphical-abstract.webp",
+          "number": "GA",
+          "layout": "primary",
+          "width": 1473,
+          "height": 507,
+          "caption": {
+            "en": "The training objective compares the mean response inside a fracture box with the highest responses outside it. The plots show the change in how often the peak falls inside the box on GRAZPEDWRI-DX and FracAtlas.",
+            "zh": "训练时比较骨折标注框内的平均响应与框外的高响应。右侧两图展示加入区域约束后，响应峰值落入标注框的比例在两个数据集上的变化。"
+          },
+          "source": "https://doi.org/10.1016/j.bspc.2026.112029",
+          "credit": "Meng et al. · Biomedical Signal Processing and Control · Author manuscript, graphical abstract",
+          "license": "",
+          "label": {
+            "en": "Graphical abstract",
+            "zh": "图形摘要"
+          }
+        }
+      ],
+      "public_source": {
+        "registry": "Crossref",
+        "url": "https://doi.org/10.1016/j.bspc.2026.112029",
+        "verified_at": "2026-12-08T04:35:36Z"
+      },
+      "role": "cocorresponding",
+      "zh_title": "骨折 X 线影像分类中的区域约束：以标注框外高响应为参照，评估响应峰值定位"
+    },
+    {
       "id": "pub-303e8f374872",
-      "field": "ai-science",
+      "field": "weather",
       "status": "published",
       "year": 2026,
       "title": "Time-series Conditional Generative Adversarial Network for High-Resolution Meteorological Observation Data to Mitigate Data Storage and Enhance Forecasting Models",
@@ -60,12 +110,29 @@
           "https://doi.org/10.1016/j.neucom.2026.135854"
         ]
       ],
-      "figures": [],
+      "figures": [
+        {
+          "file": "tcgan-fig1.webp",
+          "number": "1",
+          "layout": "primary",
+          "width": 1800,
+          "height": 889,
+          "caption": {
+            "en": "The network generates multivariate weather sequences. The authors use the generated data in seasonal forecasts with LSTM, GRU and TCN models.",
+            "zh": "网络生成多变量气象序列，再用这些数据训练 LSTM、GRU 和 TCN 模型，比较不同季节的预测表现。"
+          },
+          "source": "https://doi.org/10.1016/j.neucom.2026.135854",
+          "credit": "Qu et al. · Neurocomputing · Author manuscript, Figure 1",
+          "license": ""
+        }
+      ],
       "public_source": {
         "registry": "Crossref",
         "url": "https://doi.org/10.1016/j.neucom.2026.135854",
         "verified_at": "2026-12-05T07:55:49Z"
-      }
+      },
+      "role": "cofirst",
+      "zh_title": "面向高分辨率气象观测数据的时序条件生成对抗网络：降低存储需求并改进预测模型"
     },
     {
       "id": "pub-dede52f03599",
@@ -92,7 +159,22 @@
           "https://ttanddd.github.io/urbanwind-agentbench/"
         ]
       ],
-      "figures": [],
+      "figures": [
+        {
+          "file": "urbanwind-fig1.webp",
+          "number": "1",
+          "layout": "primary",
+          "width": 1322,
+          "height": 693,
+          "caption": {
+            "en": "UrbanWind-AgentBench gives the agent a task contract and a simulated wind environment. The evaluation checks its deliverables and recomputes numerical results against reference values.",
+            "zh": "UrbanWind-AgentBench 给出任务要求和风环境输入。智能体在隔离环境中操作仿真工具，评测程序检查交付文件，并复算数值结果、与参考值比对。"
+          },
+          "source": "https://arxiv.org/pdf/2611.19385v1#page=7",
+          "credit": "Qu et al. (2026) · arXiv:2611.19385v1, Figure 1 · CC BY 4.0",
+          "license": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
       "public_source": {
         "registry": "arXiv",
         "url": "https://arxiv.org/abs/2611.19385",

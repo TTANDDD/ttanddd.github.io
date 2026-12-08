@@ -102,9 +102,13 @@ h2{font:400 clamp(38px,4vw,56px)/1.06 var(--serif);letter-spacing:-.032em}
 .project-body .resource-links{margin-top:auto}
 .text-link{color:var(--accent);font-size:12.6px;font-weight:650;line-height:1.45}
 .section{padding-block:67px 70px}
-.filters{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-bottom:30px}
+.filters{display:grid;gap:10px;margin-bottom:30px}
+.filter-row{display:grid;grid-template-columns:90px minmax(0,1fr);gap:9px;align-items:start}
+.filter-label{font-size:12px;font-weight:650;color:var(--muted);padding-block:7px}
+.filter-options{display:flex;flex-wrap:wrap;gap:7px}
 .filters button{display:inline-flex;align-items:center;gap:7px;font-size:12.4px;line-height:1.2;font-weight:550;padding:8px 13px;background:transparent;border:1px solid var(--border);border-radius:50px;min-height:34px}
-.filters button:hover{border-color:var(--accent)}
+.filters button:hover:enabled{border-color:var(--accent)}
+.filters button:disabled{opacity:.5;cursor:default}
 .filters button[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .tab-count{font-size:10.5px;font-variant-numeric:tabular-nums;color:var(--muted)}
 .filters button[aria-pressed="true"] .tab-count{color:var(--paper);opacity:.85}
@@ -167,7 +171,8 @@ h2{font:400 clamp(38px,4vw,56px)/1.06 var(--serif);letter-spacing:-.032em}
  .menu[aria-expanded="true"] i{height:1px;border-bottom:0}
  .research{padding-block:30px 33px}.section-head{margin-bottom:17px}h2{font-size:39px}
  .project-body{padding:14px}.project-body h3{font-size:29px}.project-note{font-size:12.5px}
- .section{padding-block:36px 40px}.filters{gap:5px;margin-bottom:20px}.filters button{font-size:12px;padding:7px 10px}
+ .section{padding-block:36px 40px}.filters{gap:12px;margin-bottom:20px}.filters button{font-size:12px;padding:7px 10px}
+ .filter-row{grid-template-columns:minmax(0,1fr);gap:4px}.filter-label{padding:0}.filter-options{gap:5px}
  .paper-group{display:block;margin-top:22px;padding-top:18px}.paper-group>h3{margin-bottom:13px;font-size:24px}
  .paper-title h4{font-size:17px}.paper-note{font-size:13.5px}.paper+.paper{margin-top:16px;padding-top:15px}
  .background{padding-block:32px}.background-grid{grid-template-columns:1fr;gap:30px}.background h2{margin-bottom:15px}

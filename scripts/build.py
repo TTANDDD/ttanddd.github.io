@@ -143,11 +143,27 @@ def publication_groups(locale, base):
     return "\n".join(output)
 
 
-def publication_filters(t):
-    counts = Counter(paper["status"] for paper in DATA["papers"])
-    counts["all"] = len(DATA["papers"])
-    return "".join(f'<button type="button" data-filter="{key}" aria-pressed="{str(key=="all").lower()}">'
-                   f'{h(t[key])}<span class="tab-count">{counts[key]}</span></button>' for key in ("all","published","preprint"))
+def publication_filters(locale):
+    t = LABELS[locale]
+    papers = DATA["papers"]
+    def row(key, label, options):
+        counts = Counter(p[key] for p in papers)
+        counts["all"] = len(papers)
+        buttons = "".join(
+            f'<button type="button" data-filter="{h(value)}" aria-pressed="{str(value == "all").lower()}">'
+            f'{h(name)} <span class="tab-count">{counts[value]}</span></button>'
+            for value, name in options
+        )
+        return (f'<div class="filter-row" role="group" aria-labelledby="filter-{key}" data-filter-group="{key}">'
+                f'<span class="filter-label" id="filter-{key}">{h(label)}</span>'
+                f'<div class="filter-options">{buttons}</div></div>')
+
+    statuses = [(key, t[key]) for key in ("all", "published", "preprint")]
+    used_fields = {p["field"] for p in papers}
+    fields = [("all", t["allFields"])] + [
+        (field["id"], field["name"][locale]) for field in DATA["fields"] if field["id"] in used_fields
+    ]
+    return row("status", t["statusFilter"], statuses) + row("field", t["fieldFilter"], fields)
 
 
 def date_tag(timestamp, locale):
@@ -246,8 +262,8 @@ def render(locale):
 </div></section>
 <section id="publications" class="section shell" aria-labelledby="publications-title">
   <div class="section-head"><h2 id="publications-title">{h(t['pubs'])}</h2></div>
-  <div class="filters" data-filters hidden role="group" aria-label="{h(t['filterLabel'])}">{publication_filters(t)}</div>
-  <p class="sr-only" data-result-count aria-live="polite" data-template="{h(t['count'])}"></p>
+  <div class="filters" data-filters hidden role="group" aria-label="{h(t['filterLabel'])}">{publication_filters(locale)}</div>
+  <p class="sr-only" data-result-count aria-live="polite" data-template="{h(t['count'])}" data-empty="{h(t['noPapers'])}"></p>
   {publication_groups(locale,base)}
 </section>
 <div id="background" class="band background"><div class="shell background-grid">

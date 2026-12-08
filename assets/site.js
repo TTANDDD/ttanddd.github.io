@@ -55,37 +55,55 @@
     on(window.matchMedia("(min-width: 701px)"), "change", closeMenu);
 
     const filters = document.querySelector("[data-filters]");
-    const choices = [...filters.querySelectorAll("button[data-filter]")];
-    const allowed = new Set(choices.map(button => button.dataset.filter));
+    const rows = [...filters.querySelectorAll("[data-filter-group]")].map(row => ({
+      key: row.dataset.filterGroup,
+      buttons: [...row.querySelectorAll("button[data-filter]")]
+    }));
     const groups = [...document.querySelectorAll(".paper-group")];
+    const papers = groups.flatMap(group => [...group.querySelectorAll("[data-status]")].map(element => ({
+      element, status: element.dataset.status, field: group.dataset.field
+    })));
     const countText = document.querySelector("[data-result-count]");
-    function selectFilter(key, updateUrl) {
-      const status = allowed.has(key) ? key : "all";
-      let count = 0;
-      for (const group of groups) {
-        let groupCount = 0;
-        for (const paper of group.querySelectorAll("[data-status]")) {
-          const show = status === "all" || paper.dataset.status === status;
-          paper.hidden = !show;
-          if (show) groupCount++;
+    function applyFilters(url) {
+      const selected = {};
+      for (const {key, buttons} of rows) {
+        const value = url.searchParams.get(key);
+        selected[key] = buttons.some(button => button.dataset.filter === value) ? value : "all";
+        if (selected[key] === "all") url.searchParams.delete(key);
+      }
+      const matches = (paper, key) => selected[key] === "all" || paper[key] === selected[key];
+      let visibleCount = 0;
+      for (const paper of papers) {
+        paper.element.hidden = !matches(paper, "status") || !matches(paper, "field");
+        if (!paper.element.hidden) visibleCount++;
+      }
+      for (const group of groups) group.hidden = !group.querySelector(".paper:not([hidden])");
+      for (const {key, buttons} of rows) {
+        const other = key === "status" ? "field" : "status";
+        const candidates = papers.filter(paper => matches(paper, other));
+        for (const button of buttons) {
+          const value = button.dataset.filter;
+          const count = value === "all" ? candidates.length : candidates.filter(paper => paper[key] === value).length;
+          const active = value === selected[key];
+          button.setAttribute("aria-pressed", String(active));
+          button.disabled = !active && value !== "all" && count === 0;
+          button.querySelector(".tab-count").textContent = String(count);
         }
-        group.hidden = groupCount === 0;
-        count += groupCount;
       }
-      for (const button of choices) button.setAttribute("aria-pressed", String(button.dataset.filter === status));
-      countText.textContent = countText.dataset.template.replace("{n}", String(count));
-      if (updateUrl) {
-        const url = new URL(location.href);
-        if (status === "all") url.searchParams.delete("status");
-        else url.searchParams.set("status", status);
-        history.replaceState(history.state, "", url);
-      }
+      countText.classList.toggle("sr-only", visibleCount > 0);
+      countText.textContent = visibleCount ? countText.dataset.template.replace("{n}", String(visibleCount)) : countText.dataset.empty;
+      if (url.href !== location.href) history.replaceState(history.state, "", url);
     }
     filters.hidden = false;
-    choices.forEach(button => on(button, "click", () => selectFilter(button.dataset.filter, true)));
-    const initialFilter = new URL(location.href).searchParams.get("status");
-    selectFilter(initialFilter, Boolean(initialFilter && !allowed.has(initialFilter)));
-    on(window, "popstate", () => selectFilter(new URL(location.href).searchParams.get("status"), false));
+    for (const {key, buttons} of rows) {
+      for (const button of buttons) on(button, "click", () => {
+        const url = new URL(location.href);
+        url.searchParams.set(key, button.dataset.filter);
+        applyFilters(url);
+      });
+    }
+    applyFilters(new URL(location.href));
+    on(window, "popstate", () => applyFilters(new URL(location.href)));
 
     const navItems = [...nav.querySelectorAll("[data-nav]")];
     const sections = navItems.map(a => document.getElementById(a.dataset.nav));

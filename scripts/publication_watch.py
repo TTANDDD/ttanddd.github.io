@@ -22,6 +22,7 @@ FIELDS = [
     ("electrical", r"\b(electrical|power grid|power line|power lines|transmission line|transmission lines|insulator|insulators)\b", "Electrical engineering", "电气工程"),
     ("medical", r"\b(fracture|fractures|medical|clinical|pediatric|radiograph|radiographs)\b", "Medical imaging & healthcare", "医学影像与医疗健康"),
     ("food-environment", r"\b(grain|food safety|postharvest|ozone|voc)\b", "Food & environmental science", "食品与环境科学"),
+    ("weather", r"\b(meteorolog(?:y|ical)|weather)\b", "Meteorology", "气象科学"),
     ("ai-science", r"", "AI for Science", "AI for Science"),
 ]
 
