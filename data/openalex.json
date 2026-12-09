@@ -1,7 +1,7 @@
 {
   "source": "OpenAlex",
-  "checked_at": "2026-12-08T10:58:48Z",
-  "citations": 74,
+  "checked_at": "2026-12-09T11:33:17Z",
+  "citations": 78,
   "h_index": 4,
   "i10_index": 2,
   "papers": {
@@ -28,17 +28,17 @@
     "micius-flash": {
       "doi": "10.48550/arxiv.2611.10015",
       "work": "https://openalex.org/W7225721841",
-      "count": 0
+      "count": 1
     },
     "engiworld": {
       "doi": "10.48550/arxiv.2609.37686",
       "work": "https://openalex.org/W7214948206",
-      "count": 6
+      "count": 8
     },
     "spatialworld": {
       "doi": "10.48550/arxiv.2606.09669",
       "work": "https://openalex.org/W7164000782",
-      "count": 15
+      "count": 16
     },
     "offshore": {
       "doi": "10.1016/j.oceaneng.2026.126286",
@@ -57,12 +57,12 @@
     }
   },
   "publication_scan": {
-    "checked_at": "2026-12-08T10:58:48Z",
+    "checked_at": "2026-12-09T11:33:17Z",
     "added": [],
     "updated": [],
     "unconfirmed": 0,
     "unavailable_sources": [],
     "status": "complete",
-    "last_complete": "2026-12-08T10:58:48Z"
+    "last_complete": "2026-12-09T11:33:17Z"
   }
 }
