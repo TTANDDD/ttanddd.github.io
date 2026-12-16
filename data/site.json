@@ -49,9 +49,39 @@
         "en": "Medical imaging & healthcare",
         "zh": "医学影像与医疗健康"
       }
+    },
+    {
+      "id": "ai-science",
+      "name": {
+        "en": "AI for Science",
+        "zh": "AI for Science"
+      }
     }
   ],
   "papers": [
+    {
+      "id": "pub-5efd2fa6f1e1",
+      "field": "ai-science",
+      "status": "preprint",
+      "year": 2026,
+      "title": "Reasoning Length, Calculation Errors and Condition Dilution on WindBench",
+      "venue": "arXiv",
+      "authors": "Qu, Hailong, Li, Xinzhuo, Wang, Feng, Zhang, Zhengyang, Gu, Zhaolin, Qu, Zhongke",
+      "citation": "",
+      "links": [
+        [
+          "arXiv",
+          "https://arxiv.org/abs/2612.24519"
+        ]
+      ],
+      "figures": [],
+      "public_source": {
+        "registry": "arXiv",
+        "url": "https://arxiv.org/abs/2612.24519",
+        "verified_at": "2026-12-16T11:46:20Z"
+      },
+      "role": "first"
+    },
     {
       "id": "pub-3ec461c8d166",
       "field": "medical",
