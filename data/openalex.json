@@ -1,10 +1,15 @@
 {
   "source": "OpenAlex",
-  "checked_at": "2026-12-17T05:58:36Z",
+  "checked_at": "2026-12-18T05:29:50Z",
   "citations": 78,
   "h_index": 4,
   "i10_index": 2,
   "papers": {
+    "pub-5efd2fa6f1e1": {
+      "doi": "10.48550/arxiv.2612.24519",
+      "work": "https://openalex.org/W7252631157",
+      "count": 0
+    },
     "pub-3ec461c8d166": {
       "doi": "10.1016/j.bspc.2026.112029",
       "work": "https://openalex.org/W7243971864",
@@ -57,12 +62,12 @@
     }
   },
   "publication_scan": {
-    "checked_at": "2026-12-17T05:58:36Z",
+    "checked_at": "2026-12-18T05:29:50Z",
     "added": [],
     "updated": [],
     "unconfirmed": 0,
     "unavailable_sources": [],
     "status": "complete",
-    "last_complete": "2026-12-17T05:58:36Z"
+    "last_complete": "2026-12-18T05:29:50Z"
   }
 }
