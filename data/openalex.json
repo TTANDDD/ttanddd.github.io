@@ -1,6 +1,6 @@
 {
   "source": "OpenAlex",
-  "checked_at": "2026-12-18T05:29:50Z",
+  "checked_at": "2026-12-19T05:20:26Z",
   "citations": 78,
   "h_index": 4,
   "i10_index": 2,
@@ -62,12 +62,12 @@
     }
   },
   "publication_scan": {
-    "checked_at": "2026-12-18T05:29:50Z",
+    "checked_at": "2026-12-19T05:20:26Z",
     "added": [],
     "updated": [],
     "unconfirmed": 0,
     "unavailable_sources": [],
     "status": "complete",
-    "last_complete": "2026-12-18T05:29:50Z"
+    "last_complete": "2026-12-19T05:20:26Z"
   }
 }
