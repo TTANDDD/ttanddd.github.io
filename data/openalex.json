@@ -1,7 +1,7 @@
 {
   "source": "OpenAlex",
-  "checked_at": "2026-12-20T05:10:13Z",
-  "citations": 78,
+  "checked_at": "2026-12-21T05:47:26Z",
+  "citations": 80,
   "h_index": 4,
   "i10_index": 2,
   "papers": {
@@ -33,12 +33,12 @@
     "micius-flash": {
       "doi": "10.48550/arxiv.2611.10015",
       "work": "https://openalex.org/W7225721841",
-      "count": 1
+      "count": 2
     },
     "engiworld": {
       "doi": "10.48550/arxiv.2609.37686",
       "work": "https://openalex.org/W7214948206",
-      "count": 8
+      "count": 9
     },
     "spatialworld": {
       "doi": "10.48550/arxiv.2606.09669",
@@ -62,14 +62,12 @@
     }
   },
   "publication_scan": {
-    "checked_at": "2026-12-20T05:10:13Z",
+    "checked_at": "2026-12-21T05:47:26Z",
     "added": [],
     "updated": [],
     "unconfirmed": 0,
-    "unavailable_sources": [
-      "DataCite arXiv search"
-    ],
-    "status": "partial",
-    "last_complete": "2026-12-19T05:20:26Z"
+    "unavailable_sources": [],
+    "status": "complete",
+    "last_complete": "2026-12-21T05:47:26Z"
   }
 }
